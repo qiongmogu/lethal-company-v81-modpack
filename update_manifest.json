@@ -1,0 +1,61 @@
+{
+  "packVersion": "1.1.0",
+  "updatedAt": "2027-01-01",
+  "notes": "V1.1.0 基准版本：含复活视角与弹簧头视线修复、大红铁柜坐标同步、技能按钮与文本防遮挡、March快递船移位、导弹炮台可敲坏、Generic_Interiors新地牢及全套平衡配置。",
+  "components": [
+    {
+      "id": "FixReviveCamera",
+      "name": "复活视角与弹簧头视线修复 (FixReviveCamera)",
+      "version": "1.1.0",
+      "localFile": "BepInEx\\plugins\\FixReviveCamera\\FixReviveCamera.dll",
+      "downloadUrl": "",
+      "deletePaths": [],
+      "description": "修复按 R 复活后视角穿模及弹簧头不认复活队友视线"
+    },
+    {
+      "id": "FixClosetSync",
+      "name": "大红铁柜与飞船物品同步 (FixClosetSync)",
+      "version": "1.0.0",
+      "localFile": "BepInEx\\plugins\\FixClosetSync\\FixClosetSync.dll",
+      "downloadUrl": "",
+      "deletePaths": [],
+      "description": "房主定时与事件驱动同步大红铁柜/船内物品坐标"
+    },
+    {
+      "id": "FixSkillButton",
+      "name": "技能按钮对齐与防遮挡 (FixSkillButton)",
+      "version": "1.1.0",
+      "localFile": "BepInEx\\plugins\\FixSkillButton\\FixSkillButton.dll",
+      "downloadUrl": "",
+      "deletePaths": [],
+      "description": "对齐 ESC 技能按钮并下移技能面板重置提示文字"
+    },
+    {
+      "id": "MarchDropshipMove",
+      "name": "March 快递船位置优化 (MarchDropshipMove)",
+      "version": "1.1.0",
+      "localFile": "BepInEx\\plugins\\MarchDropshipMove\\MarchDropshipMove.dll",
+      "downloadUrl": "",
+      "deletePaths": [],
+      "description": "将 March 快递船固定移至右侧木桥小岛正中"
+    },
+    {
+      "id": "FixMissileTurretHit",
+      "name": "导弹炮台可被铲子敲坏 (FixMissileTurretHit)",
+      "version": "1.0.0",
+      "localFile": "BepInEx\\plugins\\FixMissileTurretHit\\FixMissileTurretHit.dll",
+      "downloadUrl": "",
+      "deletePaths": [],
+      "description": "允许近战武器敲坏导弹炮台并静默同步全队"
+    },
+    {
+      "id": "ModpackConfigs",
+      "name": "整合包核心配置与键位方案 (Configs)",
+      "version": "1.1.0",
+      "localFile": "BepInEx\\config\\FlipMods.BetterStamina.cfg",
+      "downloadUrl": "",
+      "deletePaths": [],
+      "description": "耐力、随机事件、衣架视距、技能点、反作弊与键位配置"
+    }
+  ]
+}
