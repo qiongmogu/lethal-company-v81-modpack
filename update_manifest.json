@@ -1,6 +1,43 @@
 {
-  "packVersion": "1.1.0",
-  "updatedAt": "2027-01-01",
-  "notes": "当前已是 v1.1.0 最新整包，暂无待推送增量补丁。后续向仓库 patches/ 目录上传 .zip/.dll/.cfg 即可在此自动显示并一键更新。",
-  "components": []
+  "packVersion": "1.1.7",
+  "updatedAt": "2027-01-02",
+  "notes": "v1.1.7 在线热更新：修复客机红铁柜同步越界 Bug (FixClosetSync v1.0.1)；补齐巨型啄木鸟及 17 项中文死因；1-5 槽位切物 + 6/7 动作隔离 + B 键释放；智能储物柜调色/降价至 300；抱脸虫尸体可卖；技能升级调整为每 $300 一级(1000 封顶)；自动清理假门/妮琪美妆/多余快递加速/反作弊/Bunker/后室等冗余文件，仅保留变电站(上限 1.5)。",
+  "components": [
+    {
+      "id": "FixClosetSync",
+      "name": "FixClosetSync 红铁柜/飞船物品同步补丁",
+      "version": "1.0.1",
+      "localFile": "BepInEx/plugins/FixClosetSync/FixClosetSync.dll",
+      "downloadUrl": "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/FixClosetSync.dll",
+      "deletePaths": [],
+      "description": "修复客机收包越界 (Reading past the end of the buffer) 导致看不见红铁柜/飞船柜子物品的问题。"
+    },
+    {
+      "id": "ModpackConfigs",
+      "name": "整合包综合热更新包 (v1.1.1 - v1.1.7 补丁+配置+瘦身)",
+      "version": "1.1.7",
+      "localFile": "",
+      "downloadUrl": "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/ModpackConfigs.zip",
+      "deletePaths": [
+        "BepInEx/plugins/【特性】假门",
+        "BepInEx/config/x753.Mimics.cfg",
+        "BepInEx/plugins/【装饰】妮琪美妆",
+        "BepInEx/plugins/TestAccount666-FastDropShip",
+        "BepInEx/config/TestAccount666.FastDropShip.cfg",
+        "BepInEx/plugins/chuxiaaaa-AntiCheat",
+        "BepInEx/config/AntiCheat.cfg",
+        "BepInEx/plugins/megumin-LethalDevMode",
+        "BepInEx/plugins/CatsArmy-BepInEx_GUI",
+        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic interiors bunker.lethalbundle",
+        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic interiors sh and br.lethalbundle",
+        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker crowbar.lethalbundle",
+        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker general.lethalbundle",
+        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker impact grenade.lethalbundle",
+        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker jammer.lethalbundle",
+        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker military shotgun.lethalbundle",
+        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker single shotgun.lethalbundle"
+      ],
+      "description": "一键同步 v1.1.1-v1.1.7 全部改动：1-5 切物/6-7 动作/商店显示、LGU 死亡死锁修复、验尸官完整中文(含啄木鸟)、舞蹈键位改为 N/H 释放 B 键、智能储物柜蓝色/300 元、抱脸虫可卖、技能每 300 升一级(1000 封顶)、变电站上限 1.5 并自动清理假门/Bunker/后室等冗余模组。"
+    }
+  ]
 }
