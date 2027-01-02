@@ -1,18 +1,18 @@
 {
-    "packVersion":  "1.1.10",
+    "packVersion":  "1.2.0",
     "updatedAt":  "2027-01-02",
-    "notes":  "v1.1.10 热更新：修正三层宽船磁铁吸附点偏移（Move Magnet Connection 改为 -0.25，解决磁铁吸不住货车的问题）；并包含 v1.1.9 开启负重能力技能及 v1.1.1–v1.1.8 全部稳定性修复与配置。",
+    "notes":  "v1.2.0 综合稳定性热更新：修正三层宽船磁铁吸不住货车（-0.25 偏移）；修复 Coroner 闪光弹空指针、LethalProgression+ 客机变量越权报错、CruiserImproved V81 货车防物品穿底失效、ButteryFixes 礼物盒协程寄存器错位、PathfindingLagFix 寻路越界、MissileTurret 炮塔判空、LethalNetworkAPI 字典安全取值；加固 FixClosetSync v1.2.0 包校验；并包含开启负重技能及全部历史修复。",
     "components":  [
                        {
                            "id":  "FixClosetSync",
                            "name":  "FixClosetSync 柜子同步 + 枪械/礼物盒/丢弃防崩综合补丁",
-                           "version":  "1.1.0",
+                           "version":  "1.2.0",
                            "localFile":  "BepInEx/plugins/FixClosetSync/FixClosetSync.dll",
                            "downloadUrl":  "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/FixClosetSync.dll",
                            "deletePaths":  [
 
                                            ],
-                           "description":  "修复红铁柜父节点与物品同步、控制板位置错位、EasterEggFixes 丢弃空指针、枪放柜子空手左键误射扣弹、左轮卡死开不了枪、拆礼物盒残留幽灵扫描圈与挡视角问题。"
+                           "description":  "修复红铁柜父节点与物品同步、控制板位置错位、EasterEggFixes 丢弃空指针、枪放柜子空手左键误射扣弹、左轮卡死开不了枪、拆礼物盒残留幽灵扫描圈与挡视角问题，并新增主机发包身份与严格包长校验。"
                        },
                        {
                            "id":  "FixReviveCamera",
@@ -38,8 +38,8 @@
                        },
                        {
                            "id":  "ModpackConfigs",
-                           "name":  "整合包综合配置热更新包 (v1.1.10 修正磁铁吸车偏移 + 开启负重技能)",
-                           "version":  "1.1.10",
+                           "name":  "整合包综合配置与 V81 模组兼容性补丁包 (v1.2.0 磁铁修复 + 7 项模组 V81 稳定性修复)",
+                           "version":  "1.2.0",
                            "localFile":  "",
                            "downloadUrl":  "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/ModpackConfigs.zip",
                            "deletePaths":  [
@@ -61,7 +61,7 @@
                                                "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker military shotgun.lethalbundle",
                                                "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker single shotgun.lethalbundle"
                                            ],
-                           "description":  "修正三层宽船磁铁点偏移（-0.25，解决磁铁吸不住货车）、开启 LethalProgression+ 负重能力技能，并汇总 v1.1.1–v1.1.9 全部配置调整与瘦身清理规则。"
+                           "description":  "包含三层宽船磁铁吸车修复（-0.25）、开启负重能力技能、以及 Coroner / LethalProgression / CruiserImproved / ButteryFixes / PathfindingLagFix / MissileTurret / LethalNetworkAPI 共 7 项 V81 底层报错与稳定性修复，汇总全部历史配置与瘦身清理规则。"
                        }
                    ]
 }
