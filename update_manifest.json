@@ -1,7 +1,7 @@
 {
-    "packVersion":  "1.1.9",
+    "packVersion":  "1.1.10",
     "updatedAt":  "2027-01-02",
-    "notes":  "v1.1.9 热更新：重新开启技能等级 (LethalProgression+) 的 Strength（负重能力）技能，并包含 v1.1.1–v1.1.8 全部稳定性修复、智能储物柜放开子弹/弹匣存放、货车脱困与按 G 下车、复活 HUD 守护及瘦身清理规则。",
+    "notes":  "v1.1.10 热更新：修正三层宽船磁铁吸附点偏移（Move Magnet Connection 改为 -0.25，解决磁铁吸不住货车的问题）；并包含 v1.1.9 开启负重能力技能及 v1.1.1–v1.1.8 全部稳定性修复与配置。",
     "components":  [
                        {
                            "id":  "FixClosetSync",
@@ -38,8 +38,8 @@
                        },
                        {
                            "id":  "ModpackConfigs",
-                           "name":  "整合包综合配置热更新包 (v1.1.9 开启负重能力技能 + 全部历史配置)",
-                           "version":  "1.1.9",
+                           "name":  "整合包综合配置热更新包 (v1.1.10 修正磁铁吸车偏移 + 开启负重技能)",
+                           "version":  "1.1.10",
                            "localFile":  "",
                            "downloadUrl":  "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/ModpackConfigs.zip",
                            "deletePaths":  [
@@ -61,7 +61,7 @@
                                                "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker military shotgun.lethalbundle",
                                                "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker single shotgun.lethalbundle"
                                            ],
-                           "description":  "重新开启 LethalProgression+ 的 Strength（负重能力）技能，并汇总 v1.1.1–v1.1.8 全部配置调整与瘦身清理规则。"
+                           "description":  "修正三层宽船磁铁点偏移（-0.25，解决磁铁吸不住货车）、开启 LethalProgression+ 负重能力技能，并汇总 v1.1.1–v1.1.9 全部配置调整与瘦身清理规则。"
                        }
                    ]
 }
