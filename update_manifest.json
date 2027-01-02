@@ -1,61 +1,67 @@
 {
-  "packVersion": "1.1.8",
-  "updatedAt": "2027-01-02",
-  "notes": "v1.1.8 联机稳定性综合热更新：修复红铁柜/飞船父节点同步与丢弃中断 Bug (FixClosetSync v1.1.0)；修复枪放柜子空手开火扣弹与左轮卡死不发射；清理已拆礼物盒幽灵扫描圈与挡视角模型；修复复活后左上角 UI/准星消失及观战列表误标已复活队友死亡 (FixReviveCamera v1.2.0)；智能储物柜放开子弹/弹匣存放；新增货车岩石防卡脱困与车内按 G 一键免转头安全下车 (MarchDropshipMove v1.2.0)。",
-  "components": [
-    {
-      "id": "FixClosetSync",
-      "name": "FixClosetSync 柜子同步 + 枪械/礼物盒/丢弃防崩综合补丁",
-      "version": "1.1.0",
-      "localFile": "BepInEx/plugins/FixClosetSync/FixClosetSync.dll",
-      "downloadUrl": "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/FixClosetSync.dll",
-      "deletePaths": [],
-      "description": "修复红铁柜父节点与物品同步、控制板位置错位、EasterEggFixes 丢弃空指针、枪放柜子空手左键误射扣弹、左轮卡死开不了枪、拆礼物盒残留幽灵扫描圈与挡视角问题。"
-    },
-    {
-      "id": "FixReviveCamera",
-      "name": "FixReviveCamera 复活视角 + 左上角 HUD 与观战状态修复",
-      "version": "1.2.0",
-      "localFile": "BepInEx/plugins/FixReviveCamera/FixReviveCamera.dll",
-      "downloadUrl": "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/FixReviveCamera.dll",
-      "deletePaths": [],
-      "description": "修复复活后或局中左上角血条/体力/电量/准星/交互提示消失的问题，并清理观战界面对已复活队友残留的已死亡框。"
-    },
-    {
-      "id": "MarchDropshipMove",
-      "name": "MarchDropshipMove 快递点 + 货车岩石脱困与按 G 下车补丁",
-      "version": "1.2.0",
-      "localFile": "BepInEx/plugins/MarchDropshipMove/MarchDropshipMove.dll",
-      "downloadUrl": "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/MarchDropshipMove.dll",
-      "deletePaths": [],
-      "description": "自动将卡在飞船旁岩石夹缝中的货车水平推离脱困以消除视角抽搐，并支持在车内空手按 G 键无需转头直接安全下车。"
-    },
-    {
-      "id": "ModpackConfigs",
-      "name": "整合包综合配置热更新包 (v1.1.8 智能柜放开子弹 + 磁铁微调)",
-      "version": "1.1.8",
-      "localFile": "",
-      "downloadUrl": "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/ModpackConfigs.zip",
-      "deletePaths": [
-        "BepInEx/plugins/【特性】假门",
-        "BepInEx/config/x753.Mimics.cfg",
-        "BepInEx/plugins/【装饰】妮琪美妆",
-        "BepInEx/plugins/TestAccount666-FastDropShip",
-        "BepInEx/config/TestAccount666.FastDropShip.cfg",
-        "BepInEx/plugins/chuxiaaaa-AntiCheat",
-        "BepInEx/config/AntiCheat.cfg",
-        "BepInEx/plugins/megumin-LethalDevMode",
-        "BepInEx/plugins/CatsArmy-BepInEx_GUI",
-        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic interiors bunker.lethalbundle",
-        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic interiors sh and br.lethalbundle",
-        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker crowbar.lethalbundle",
-        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker general.lethalbundle",
-        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker impact grenade.lethalbundle",
-        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker jammer.lethalbundle",
-        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker military shotgun.lethalbundle",
-        "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker single shotgun.lethalbundle"
-      ],
-      "description": "智能储物柜放开所有子弹与弹匣存放（枪械仍保留在黑名单）、微调大船磁铁吸附点距离，并汇总 v1.1.1-v1.1.8 全部配置与瘦身清理规则。"
-    }
-  ]
+    "packVersion":  "1.1.9",
+    "updatedAt":  "2027-01-02",
+    "notes":  "v1.1.9 热更新：重新开启技能等级 (LethalProgression+) 的 Strength（负重能力）技能，并包含 v1.1.1–v1.1.8 全部稳定性修复、智能储物柜放开子弹/弹匣存放、货车脱困与按 G 下车、复活 HUD 守护及瘦身清理规则。",
+    "components":  [
+                       {
+                           "id":  "FixClosetSync",
+                           "name":  "FixClosetSync 柜子同步 + 枪械/礼物盒/丢弃防崩综合补丁",
+                           "version":  "1.1.0",
+                           "localFile":  "BepInEx/plugins/FixClosetSync/FixClosetSync.dll",
+                           "downloadUrl":  "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/FixClosetSync.dll",
+                           "deletePaths":  [
+
+                                           ],
+                           "description":  "修复红铁柜父节点与物品同步、控制板位置错位、EasterEggFixes 丢弃空指针、枪放柜子空手左键误射扣弹、左轮卡死开不了枪、拆礼物盒残留幽灵扫描圈与挡视角问题。"
+                       },
+                       {
+                           "id":  "FixReviveCamera",
+                           "name":  "FixReviveCamera 复活视角 + 左上角 HUD 与观战状态修复",
+                           "version":  "1.2.0",
+                           "localFile":  "BepInEx/plugins/FixReviveCamera/FixReviveCamera.dll",
+                           "downloadUrl":  "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/FixReviveCamera.dll",
+                           "deletePaths":  [
+
+                                           ],
+                           "description":  "修复复活后或局中左上角血条/体力/电量/准星/交互提示消失的问题，并清理观战界面对已复活队友残留的已死亡框。"
+                       },
+                       {
+                           "id":  "MarchDropshipMove",
+                           "name":  "MarchDropshipMove 快递点 + 货车岩石脱困与按 G 下车补丁",
+                           "version":  "1.2.0",
+                           "localFile":  "BepInEx/plugins/MarchDropshipMove/MarchDropshipMove.dll",
+                           "downloadUrl":  "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/MarchDropshipMove.dll",
+                           "deletePaths":  [
+
+                                           ],
+                           "description":  "自动将卡在飞船旁岩石夹缝中的货车水平推离脱困以消除视角抽搐，并支持在车内空手按 G 键无需转头直接安全下车。"
+                       },
+                       {
+                           "id":  "ModpackConfigs",
+                           "name":  "整合包综合配置热更新包 (v1.1.9 开启负重能力技能 + 全部历史配置)",
+                           "version":  "1.1.9",
+                           "localFile":  "",
+                           "downloadUrl":  "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/ModpackConfigs.zip",
+                           "deletePaths":  [
+                                               "BepInEx/plugins/【特性】假门",
+                                               "BepInEx/config/x753.Mimics.cfg",
+                                               "BepInEx/plugins/【装饰】妮琪美妆",
+                                               "BepInEx/plugins/TestAccount666-FastDropShip",
+                                               "BepInEx/config/TestAccount666.FastDropShip.cfg",
+                                               "BepInEx/plugins/chuxiaaaa-AntiCheat",
+                                               "BepInEx/config/AntiCheat.cfg",
+                                               "BepInEx/plugins/megumin-LethalDevMode",
+                                               "BepInEx/plugins/CatsArmy-BepInEx_GUI",
+                                               "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic interiors bunker.lethalbundle",
+                                               "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic interiors sh and br.lethalbundle",
+                                               "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker crowbar.lethalbundle",
+                                               "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker general.lethalbundle",
+                                               "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker impact grenade.lethalbundle",
+                                               "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker jammer.lethalbundle",
+                                               "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker military shotgun.lethalbundle",
+                                               "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker single shotgun.lethalbundle"
+                                           ],
+                           "description":  "重新开启 LethalProgression+ 的 Strength（负重能力）技能，并汇总 v1.1.1–v1.1.8 全部配置调整与瘦身清理规则。"
+                       }
+                   ]
 }
