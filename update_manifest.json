@@ -1,21 +1,39 @@
 {
-  "packVersion": "1.1.7",
+  "packVersion": "1.1.8",
   "updatedAt": "2027-01-02",
-  "notes": "v1.1.7 在线热更新：修复客机红铁柜同步越界 Bug (FixClosetSync v1.0.1)；补齐巨型啄木鸟及 17 项中文死因；1-5 槽位切物 + 6/7 动作隔离 + B 键释放；智能储物柜调色/降价至 300；抱脸虫尸体可卖；技能升级调整为每 $300 一级(1000 封顶)；自动清理假门/妮琪美妆/多余快递加速/反作弊/Bunker/后室等冗余文件，仅保留变电站(上限 1.5)。",
+  "notes": "v1.1.8 联机稳定性综合热更新：修复红铁柜/飞船父节点同步与丢弃中断 Bug (FixClosetSync v1.1.0)；修复枪放柜子空手开火扣弹与左轮卡死不发射；清理已拆礼物盒幽灵扫描圈与挡视角模型；修复复活后左上角 UI/准星消失及观战列表误标已复活队友死亡 (FixReviveCamera v1.2.0)；智能储物柜放开子弹/弹匣存放；新增货车岩石防卡脱困与车内按 G 一键免转头安全下车 (MarchDropshipMove v1.2.0)。",
   "components": [
     {
       "id": "FixClosetSync",
-      "name": "FixClosetSync 红铁柜/飞船物品同步补丁",
-      "version": "1.0.1",
+      "name": "FixClosetSync 柜子同步 + 枪械/礼物盒/丢弃防崩综合补丁",
+      "version": "1.1.0",
       "localFile": "BepInEx/plugins/FixClosetSync/FixClosetSync.dll",
       "downloadUrl": "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/FixClosetSync.dll",
       "deletePaths": [],
-      "description": "修复客机收包越界 (Reading past the end of the buffer) 导致看不见红铁柜/飞船柜子物品的问题。"
+      "description": "修复红铁柜父节点与物品同步、控制板位置错位、EasterEggFixes 丢弃空指针、枪放柜子空手左键误射扣弹、左轮卡死开不了枪、拆礼物盒残留幽灵扫描圈与挡视角问题。"
+    },
+    {
+      "id": "FixReviveCamera",
+      "name": "FixReviveCamera 复活视角 + 左上角 HUD 与观战状态修复",
+      "version": "1.2.0",
+      "localFile": "BepInEx/plugins/FixReviveCamera/FixReviveCamera.dll",
+      "downloadUrl": "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/FixReviveCamera.dll",
+      "deletePaths": [],
+      "description": "修复复活后或局中左上角血条/体力/电量/准星/交互提示消失的问题，并清理观战界面对已复活队友残留的已死亡框。"
+    },
+    {
+      "id": "MarchDropshipMove",
+      "name": "MarchDropshipMove 快递点 + 货车岩石脱困与按 G 下车补丁",
+      "version": "1.2.0",
+      "localFile": "BepInEx/plugins/MarchDropshipMove/MarchDropshipMove.dll",
+      "downloadUrl": "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/MarchDropshipMove.dll",
+      "deletePaths": [],
+      "description": "自动将卡在飞船旁岩石夹缝中的货车水平推离脱困以消除视角抽搐，并支持在车内空手按 G 键无需转头直接安全下车。"
     },
     {
       "id": "ModpackConfigs",
-      "name": "整合包综合热更新包 (v1.1.1 - v1.1.7 补丁+配置+瘦身)",
-      "version": "1.1.7",
+      "name": "整合包综合配置热更新包 (v1.1.8 智能柜放开子弹 + 磁铁微调)",
+      "version": "1.1.8",
       "localFile": "",
       "downloadUrl": "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/ModpackConfigs.zip",
       "deletePaths": [
@@ -37,7 +55,7 @@
         "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker military shotgun.lethalbundle",
         "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker single shotgun.lethalbundle"
       ],
-      "description": "一键同步 v1.1.1-v1.1.7 全部改动：1-5 切物/6-7 动作/商店显示、LGU 死亡死锁修复、验尸官完整中文(含啄木鸟)、舞蹈键位改为 N/H 释放 B 键、智能储物柜蓝色/300 元、抱脸虫可卖、技能每 300 升一级(1000 封顶)、变电站上限 1.5 并自动清理假门/Bunker/后室等冗余模组。"
+      "description": "智能储物柜放开所有子弹与弹匣存放（枪械仍保留在黑名单）、微调大船磁铁吸附点距离，并汇总 v1.1.1-v1.1.8 全部配置与瘦身清理规则。"
     }
   ]
 }
