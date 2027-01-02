@@ -1,29 +1,29 @@
 {
-    "packVersion":  "1.2.0",
+    "packVersion":  "1.2.1",
     "updatedAt":  "2027-01-02",
-    "notes":  "v1.2.0 综合稳定性热更新：修正三层宽船磁铁吸不住货车（-0.25 偏移）；修复 Coroner 闪光弹空指针、LethalProgression+ 客机变量越权报错、CruiserImproved V81 货车防物品穿底失效、ButteryFixes 礼物盒协程寄存器错位、PathfindingLagFix 寻路越界、MissileTurret 炮塔判空、LethalNetworkAPI 字典安全取值；加固 FixClosetSync v1.2.0 包校验；并包含开启负重技能及全部历史修复。",
+    "notes":  "v1.2.1 紧急修复热更新：修复 FixClosetSync 拦截 EasterEggFixes.ThrowPrep 时误返 false 导致按 G 丢不了物品的严重 Bug (FixClosetSync v1.2.1)；关闭 ModularFixes 收起手电双光束冲突（EnablePocketFlashlightIlluminationFix = false）；修复 FixReviveCamera 启动时 PatchAll 目标方法名错误导致复活补丁未挂载的问题 (FixReviveCamera v1.2.1)。",
     "components":  [
                        {
                            "id":  "FixClosetSync",
                            "name":  "FixClosetSync 柜子同步 + 枪械/礼物盒/丢弃防崩综合补丁",
-                           "version":  "1.2.0",
+                           "version":  "1.2.1",
                            "localFile":  "BepInEx/plugins/FixClosetSync/FixClosetSync.dll",
                            "downloadUrl":  "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/FixClosetSync.dll",
                            "deletePaths":  [
 
                                            ],
-                           "description":  "修复红铁柜父节点与物品同步、控制板位置错位、EasterEggFixes 丢弃空指针、枪放柜子空手左键误射扣弹、左轮卡死开不了枪、拆礼物盒残留幽灵扫描圈与挡视角问题，并新增主机发包身份与严格包长校验。"
+                           "description":  "紧急修复拦截 EasterEggFixes.ThrowPrep 时误将返回值置为 false 导致按 G 无法丢物品的 Bug；保留红铁柜同步、枪放柜子防误射、左轮防卡死、礼物盒幽灵清理与主机严格包校验。"
                        },
                        {
                            "id":  "FixReviveCamera",
                            "name":  "FixReviveCamera 复活视角 + 左上角 HUD 与观战状态修复",
-                           "version":  "1.2.0",
+                           "version":  "1.2.1",
                            "localFile":  "BepInEx/plugins/FixReviveCamera/FixReviveCamera.dll",
                            "downloadUrl":  "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/FixReviveCamera.dll",
                            "deletePaths":  [
 
                                            ],
-                           "description":  "修复复活后或局中左上角血条/体力/电量/准星/交互提示消失的问题，并清理观战界面对已复活队友残留的已死亡框。"
+                           "description":  "修复启动时因错误目标方法名导致 Harmony PatchAll 中断的问题，使局中复活视角、HUD 守护及观战列表清理全部正常挂载生效。"
                        },
                        {
                            "id":  "MarchDropshipMove",
@@ -38,8 +38,8 @@
                        },
                        {
                            "id":  "ModpackConfigs",
-                           "name":  "整合包综合配置与 V81 模组兼容性补丁包 (v1.2.0 磁铁修复 + 7 项模组 V81 稳定性修复)",
-                           "version":  "1.2.0",
+                           "name":  "整合包综合配置与 V81 模组兼容性补丁包 (v1.2.1 关闭手电双光束 + 磁铁修复 + 7 项 V81 修复)",
+                           "version":  "1.2.1",
                            "localFile":  "",
                            "downloadUrl":  "https://raw.githubusercontent.com/qiongmogu/lethal-company-v81-modpack/main/patches/ModpackConfigs.zip",
                            "deletePaths":  [
@@ -61,7 +61,7 @@
                                                "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker military shotgun.lethalbundle",
                                                "BepInEx/plugins/Generic_GMD-Generic_Interiors/generic scrap bunker single shotgun.lethalbundle"
                                            ],
-                           "description":  "包含三层宽船磁铁吸车修复（-0.25）、开启负重能力技能、以及 Coroner / LethalProgression / CruiserImproved / ButteryFixes / PathfindingLagFix / MissileTurret / LethalNetworkAPI 共 7 项 V81 底层报错与稳定性修复，汇总全部历史配置与瘦身清理规则。"
+                           "description":  "关闭 ModularFixes 收起手电双光线冲突、包含三层宽船磁铁吸车修复（-0.25）、开启负重能力技能，以及 7 项 V81 模组稳定性修复与全部历史配置。"
                        }
                    ]
 }
